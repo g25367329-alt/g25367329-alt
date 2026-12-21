@@ -38,6 +38,16 @@ Independent developer exploring applied AI, low-level systems, real-time graphic
 </tr>
 </table>
 
+## Featured project
+
+### [AEGIS — System Intelligence](https://github.com/g25367329-alt/aegis-system-intelligence)
+
+A local-first system observability engine written in Rust: real-time telemetry, rolling anomaly detection, process analytics, an embedded dashboard, and reproducible diagnostic sessions.
+
+`Rust` · `Windows / Linux` · `System telemetry` · `GitHub Actions`
+
+[Source code](https://github.com/g25367329-alt/aegis-system-intelligence) · [Builds & tests](https://github.com/g25367329-alt/aegis-system-intelligence/actions)
+
 ## My approach
 
 ```text
