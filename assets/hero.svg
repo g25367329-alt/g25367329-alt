@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+<title id="title">Build beyond the default.</title>
+<desc id="desc">Independent developer, applied AI, systems and real-time engineering.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#070b10"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#27f2c5" stop-opacity=".16"/><stop offset="1" stop-color="#27f2c5" stop-opacity="0"/></radialGradient>
+ <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6fffdc"/><stop offset="1" stop-color="#1b5664"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#718a9f" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1120" height="330" rx="14" fill="url(#bg)"/>
+<rect width="1120" height="330" rx="14" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="1119" height="329" rx="14" stroke="#526778" stroke-opacity=".46" fill="none"/>
+<ellipse cx="872" cy="170" rx="280" ry="180" fill="url(#halo)"/>
+<g transform="translate(868 167)" fill="none" stroke="url(#edge)">
+ <circle r="124" stroke-opacity=".18" stroke-dasharray="2 7"/>
+ <circle r="98" stroke-opacity=".32"/>
+ <circle r="69" stroke-opacity=".3" stroke-dasharray="2 5"/>
+ <ellipse rx="146" ry="51" transform="rotate(-34)" stroke-width="1.5" stroke-opacity=".75"/>
+ <ellipse rx="146" ry="51" transform="rotate(34)" stroke-width="1.5" stroke-opacity=".54"/>
+ <ellipse rx="42" ry="124" transform="rotate(14)" stroke-opacity=".53"/>
+ <path d="M0-76 66-38V38L0 76-66 38V-38Z M0-76V0L66 38M0 0-66 38M-66-38 0 0 66-38M0 0V76" stroke-width="1.8"/>
+ <path d="M-21-46 21-46M-21 46 21 46" stroke="#86ffe0" stroke-opacity=".5"/>
+</g>
+<g fill="#91ffe3"><circle cx="868" cy="167" r="4"/><circle cx="979" cy="86" r="3"/><circle cx="757" cy="247" r="3"/><circle cx="901" cy="52" r="2"/><circle cx="991" cy="228" r="2"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#68f4d0" font-size="12" letter-spacing="3">
+ <rect x="44" y="43" width="7" height="7" rx="1" fill="#68f4d0"/><text x="64" y="51">INDEPENDENT DEVELOPMENT</text>
+ <text x="44" y="285" fill="#9baab8" letter-spacing="1.4">APPLIED AI / SYSTEMS / REAL-TIME ENGINEERING</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="60" letter-spacing="-2.7">
+ <text x="42" y="131" fill="#f3f6f7">BUILD BEYOND</text>
+ <text x="42" y="198" fill="#f3f6f7">THE DEFAULT<tspan fill="#68f4d0">.</tspan></text>
+</g>
+<path d="M44 237H340" stroke="#648392" stroke-opacity=".45"/><path d="M44 237H115" stroke="#68f4d0" stroke-width="2"/>
+<path d="M1071 38h10v10M38 282v10h10M1071 292h10v-10" fill="none" stroke="#68f4d0" stroke-opacity=".55"/>
+</svg>
